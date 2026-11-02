@@ -1,0 +1,9 @@
+flowchart TB
+raw(raw sources data1, data2) --> prep(prepare_data, checks, encodes, raises warnings)
+sim(simulate_data) --> prep
+prep --> naive(naive_linkage)
+prep --> fit(StEM)
+fit --> delta(linkage output Δ, chains γ, η, α, φ)
+delta --> diag(RL_diagnostics, print, plot)
+wrap(link_with_&lt;pkg&gt;) --> diag
+diag --> alles(convergence, linkage score, FDP estimation, discrepancy measures, agreement rates, data comparison)

@@ -30,7 +30,6 @@ funding: "This research received no funding from any agency in the public, comme
 bibliography: Article-references.bib
 editor: visual
 number-sections: true
-fig-format: svg
 execute:
   cache: true
 format:
@@ -1400,7 +1399,7 @@ Notwithstanding these considerations, *FlexRL* provides a framework that connect
 
 ## Data and Code Availability
 
-The *FlexRL* package is available from the Comprehensive R Archive Network (`CRAN`) or from the package [GitHub repository](https://github.com/robachowyk/FlexRL/) alongside documentation and vignettes describing its functionality. *FlexRL* is also available as a module in `JASP 1.0` [@JASP2026]. The script is available as supplementary material and on the [GitHub repository](https://github.com/robachowyk/FlexRL/tree/master/vignettes/article) of the package. 
+The *FlexRL* package is available from the Comprehensive R Archive Network (`CRAN`) or from the package [GitHub repository](https://github.com/robachowyk/FlexRL/) alongside documentation and vignettes describing its functionality. *FlexRL* is also available as a module in `JASP 1.0` [@JASP2026]. The script is available as supplementary material and on the [GitHub repository](https://github.com/robachowyk/FlexRL/tree/master/vignettes/article) of the package.
 
 ## Acknowledgements
 
