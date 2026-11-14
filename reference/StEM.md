@@ -207,7 +207,7 @@ fit3 <- StEM( data = prep_data, StEM_iter = 5, StEM_burnin = 2,
 #> FlexRL
 apply(fit3$alpha$V4[2:5,], 2, mean)
 #>           g   intercept          Xe          Xf 
-#> -1.13048839 -2.14282882 -0.08845059  0.39299854 
+#> -1.13048837 -2.14282886 -0.08845059  0.39299854 
 cond_hazard_params3$V4
 #> [1] -1.2039728 -0.3566749 -0.5108256 -0.6931472
 head(fit3$Delta[fit3$Delta$x > 0.5, ])
@@ -235,9 +235,9 @@ fit4 <- StEM( data = prep_data, StEM_iter = 2, StEM_burnin = 1,
 #>   PIV 'V1', file B hit its mistake bound on 50% of StEM iterations.
 apply(fit4$alpha$V4, 2, mean)
 #>        log_h1        log_h2        log_h3        log_h4            Xe 
-#>  -0.124675252  -1.965644581 -19.676426166  -1.218537916   0.007940481 
+#>  -0.124675272  -1.965644466 -19.676415779  -1.218537936   0.007940477 
 #>            Xf 
-#>  -0.224878671 
+#>  -0.224878668 
 cond_hazard_params4$V4
 #> [1] -0.5108256 -0.6931472 -0.9162907 -1.2039728 -1.6094379 -2.3025851
 head(fit4$Delta[fit4$Delta$x > 0.5, ])
