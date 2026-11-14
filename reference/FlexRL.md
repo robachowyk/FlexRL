@@ -138,35 +138,35 @@ diag # print(diag)
 #>   original one, which requires links and non-links to have similar distributions; similar
 #>   score-based FDP estimates on the original and augmented tasks support this prerequisite.
 #> 
-#>   Multivariate MMD  (linked A vs. A):  0.0073
-#>   Multivariate MMD  (linked B vs. B):  0.0098
+#>   Multivariate MMD  (linked A vs. A):  0.007
+#>   Multivariate MMD  (linked B vs. B):  0.010
 #> 
-#>   IoU support V1  (linked A vs. A):  0.8000
-#>   IoU support V2  (linked A vs. A):  0.8333
-#>   IoU support V3  (linked A vs. A):  1.0000
-#>   IoU support V4  (linked A vs. A):  1.0000
-#>   IoU support V1  (linked B vs. B):  0.8000
-#>   IoU support V2  (linked B vs. B):  0.8333
-#>   IoU support V3  (linked B vs. B):  1.0000
-#>   IoU support V4  (linked B vs. B):  1.0000
+#>   IoU support V1  (linked A vs. A):  0.800
+#>   IoU support V2  (linked A vs. A):  0.833
+#>   IoU support V3  (linked A vs. A):  1.000
+#>   IoU support V4  (linked A vs. A):  1.000
+#>   IoU support V1  (linked B vs. B):  0.800
+#>   IoU support V2  (linked B vs. B):  0.833
+#>   IoU support V3  (linked B vs. B):  1.000
+#>   IoU support V4  (linked B vs. B):  1.000
 #> 
-#>   Agreement V1  (linked A vs. linked B):  0.9625
-#>   Agreement V2  (linked A vs. linked B):  0.9125
-#>   Agreement V3  (linked A vs. linked B):  0.9000
-#>   Agreement V4  (linked A vs. linked B):  0.8750
-#>   Agreement V1  (true pairs):  0.9200
-#>   Agreement V2  (true pairs):  0.9400
-#>   Agreement V3  (true pairs):  0.9100
-#>   Agreement V4  (true pairs):  0.7900
+#>   Agreement V1  (linked A vs. linked B):  0.963
+#>   Agreement V2  (linked A vs. linked B):  0.912
+#>   Agreement V3  (linked A vs. linked B):  0.900
+#>   Agreement V4  (linked A vs. linked B):  0.875
+#>   Agreement V1  (true pairs):  0.920
+#>   Agreement V2  (true pairs):  0.940
+#>   Agreement V3  (true pairs):  0.910
+#>   Agreement V4  (true pairs):  0.790
 #> 
-#>   SMD V1 values: {0, 1, 2, ...}  (linked A vs. A):  -0.0816, 0.0699, 0.0446, ...
-#>   SMD V2 values: {0, 4, 5, ...}  (linked A vs. A):  -0.1159, 0.1226, -0.1087, ...
-#>   SMD V3 values: {2, 4, 6, ...}  (linked A vs. A):  0.1194, -0.0997, -0.1079, ...
-#>   SMD V4                         (linked A vs. A):  0.0324
-#>   SMD V1 values: {2, 4, 5, ...}  (linked B vs. B):  0.1485, 0.0755, -0.1731, ...
-#>   SMD V2 values: {0, 1, 5, ...}  (linked B vs. B):  -0.0707, 0.0984, -0.1133, ...
-#>   SMD V3 values: {3, 4, 7, ...}  (linked B vs. B):  0.1021, 0.0651, -0.0666, ...
-#>   SMD V4                         (linked B vs. B):  -0.1509
+#>   SMD V1 values: {0, 1, 2, ...}  (linked A vs. A):  -0.082, 0.070, 0.045, ...
+#>   SMD V2 values: {0, 4, 5, ...}  (linked A vs. A):  -0.116, 0.123, -0.109, ...
+#>   SMD V3 values: {2, 4, 6, ...}  (linked A vs. A):  0.119, -0.100, -0.108, ...
+#>   SMD V4                         (linked A vs. A):  0.032
+#>   SMD V1 values: {2, 4, 5, ...}  (linked B vs. B):  0.149, 0.076, -0.173, ...
+#>   SMD V2 values: {0, 1, 5, ...}  (linked B vs. B):  -0.071, 0.098, -0.113, ...
+#>   SMD V3 values: {3, 4, 7, ...}  (linked B vs. B):  0.102, 0.065, -0.067, ...
+#>   SMD V4                         (linked B vs. B):  -0.151
 print(diag, threshold = 0.75)
 #> <RL_diagnostics>
 #> 
@@ -189,35 +189,35 @@ print(diag, threshold = 0.75)
 #>   original one, which requires links and non-links to have similar distributions; similar
 #>   score-based FDP estimates on the original and augmented tasks support this prerequisite.
 #> 
-#>   Multivariate MMD  (linked A vs. A):  0.0098
-#>   Multivariate MMD  (linked B vs. B):  0.0124
+#>   Multivariate MMD  (linked A vs. A):  0.010
+#>   Multivariate MMD  (linked B vs. B):  0.012
 #> 
-#>   IoU support V1  (linked A vs. A):  0.8000
-#>   IoU support V2  (linked A vs. A):  0.8333
-#>   IoU support V3  (linked A vs. A):  1.0000
-#>   IoU support V4  (linked A vs. A):  1.0000
-#>   IoU support V1  (linked B vs. B):  0.8000
-#>   IoU support V2  (linked B vs. B):  0.8333
-#>   IoU support V3  (linked B vs. B):  0.8571
-#>   IoU support V4  (linked B vs. B):  1.0000
+#>   IoU support V1  (linked A vs. A):  0.800
+#>   IoU support V2  (linked A vs. A):  0.833
+#>   IoU support V3  (linked A vs. A):  1.000
+#>   IoU support V4  (linked A vs. A):  1.000
+#>   IoU support V1  (linked B vs. B):  0.800
+#>   IoU support V2  (linked B vs. B):  0.833
+#>   IoU support V3  (linked B vs. B):  0.857
+#>   IoU support V4  (linked B vs. B):  1.000
 #> 
-#>   Agreement V1  (linked A vs. linked B):  0.9848
-#>   Agreement V2  (linked A vs. linked B):  0.9242
-#>   Agreement V3  (linked A vs. linked B):  0.9242
-#>   Agreement V4  (linked A vs. linked B):  0.8939
-#>   Agreement V1  (true pairs):  0.9200
-#>   Agreement V2  (true pairs):  0.9400
-#>   Agreement V3  (true pairs):  0.9100
-#>   Agreement V4  (true pairs):  0.7900
+#>   Agreement V1  (linked A vs. linked B):  0.985
+#>   Agreement V2  (linked A vs. linked B):  0.924
+#>   Agreement V3  (linked A vs. linked B):  0.924
+#>   Agreement V4  (linked A vs. linked B):  0.894
+#>   Agreement V1  (true pairs):  0.920
+#>   Agreement V2  (true pairs):  0.940
+#>   Agreement V3  (true pairs):  0.910
+#>   Agreement V4  (true pairs):  0.790
 #> 
-#>   SMD V1 values: {0, 1, 5, ...}  (linked A vs. A):  -0.0816, 0.1199, -0.0691, ...
-#>   SMD V2 values: {0, 2, 3, ...}  (linked A vs. A):  -0.1159, 0.0969, -0.1308, ...
-#>   SMD V3 values: {1, 2, 6, ...}  (linked A vs. A):  -0.0923, 0.1514, -0.0799, ...
-#>   SMD V4                         (linked A vs. A):  0.0794
-#>   SMD V1 values: {1, 2, 5, ...}  (linked B vs. B):  0.0924, 0.1615, -0.2152, ...
-#>   SMD V2 values: {2, 3, 6, ...}  (linked B vs. B):  0.0753, -0.1055, 0.0838, ...
-#>   SMD V3 values: {0, 4, 7, ...}  (linked B vs. B):  -0.1003, 0.1021, -0.1171, ...
-#>   SMD V4                         (linked B vs. B):  -0.0711
+#>   SMD V1 values: {0, 1, 5, ...}  (linked A vs. A):  -0.082, 0.120, -0.069, ...
+#>   SMD V2 values: {0, 2, 3, ...}  (linked A vs. A):  -0.116, 0.097, -0.131, ...
+#>   SMD V3 values: {1, 2, 6, ...}  (linked A vs. A):  -0.092, 0.151, -0.080, ...
+#>   SMD V4                         (linked A vs. A):  0.079
+#>   SMD V1 values: {1, 2, 5, ...}  (linked B vs. B):  0.092, 0.162, -0.215, ...
+#>   SMD V2 values: {2, 3, 6, ...}  (linked B vs. B):  0.075, -0.106, 0.084, ...
+#>   SMD V3 values: {0, 4, 7, ...}  (linked B vs. B):  -0.100, 0.102, -0.117, ...
+#>   SMD V4                         (linked B vs. B):  -0.071
 plot(diag, "scores")
 
 plot(diag, "distributions", threshold = 0.75)

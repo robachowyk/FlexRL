@@ -1,4 +1,4 @@
-# FlexRL
+# FlexRL ![FlexRL hex sticker](reference/figures/logo.png)
 
 ## Overview
 
@@ -34,7 +34,7 @@ use FlexRL for linkage.
 
 #### 📣 News
 
-- Version 1.0.0 of **FlexRL** is ready for use on
+- Version 2.0.0 of **FlexRL** is ready for use on
   [CRAN](https://cran.r-project.org/package=FlexRL)!
 - **FlexRL** will be soon available on [JASP](https://jasp-stats.org/)
 

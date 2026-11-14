@@ -1,6 +1,8 @@
 # Changelog
 
-## FlexRL 1.0.1 (release candidate)
+## FlexRL 2.0.0 (release)
+
+CRAN release: 2026-11-08
 
 - Bugs fixed.
 - Performance: the Gibbs machinery is ~100x faster end-to-end on the

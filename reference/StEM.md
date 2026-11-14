@@ -235,7 +235,7 @@ fit4 <- StEM( data = prep_data, StEM_iter = 2, StEM_burnin = 1,
 #>   PIV 'V1', file B hit its mistake bound on 50% of StEM iterations.
 apply(fit4$alpha$V4, 2, mean)
 #>        log_h1        log_h2        log_h3        log_h4            Xe 
-#>  -0.124675252  -1.965644581 -19.676423339  -1.218537916   0.007940481 
+#>  -0.124675252  -1.965644581 -19.676426166  -1.218537916   0.007940481 
 #>            Xf 
 #>  -0.224878671 
 cond_hazard_params4$V4
