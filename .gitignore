@@ -9,3 +9,4 @@ docs
 *.so
 *.tar.gz
 FlexRL.Rcheck/
+Article-FlexRL.qmd

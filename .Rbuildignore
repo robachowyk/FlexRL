@@ -18,4 +18,4 @@
 ^vignettes/.*_files$
 ^vignettes/figure$
 ^vignettes/cache$
-^vignettes/article$
+^vignettes/Article*
