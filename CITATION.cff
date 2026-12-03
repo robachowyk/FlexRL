@@ -10,7 +10,7 @@ message: >-
 type: software
 authors:
   - given-names: Kayané
-    family-names: robach
+    family-names: Robach
     email: k.c.robach@amsterdamumc.nl
     affiliation: Amsterdam UMC
     orcid: 'https://orcid.org/0000-0002-5725-623X'
