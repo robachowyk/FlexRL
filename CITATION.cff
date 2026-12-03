@@ -1,13 +1,32 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
 cff-version: 1.2.0
-message: "If you are happy with FlexRL, please cite us! If you are unhappy, please cite us anyway (and feel free to complain as well)."
+title: FlexRL
+message: >-
+  If you are happy with FlexRL, please cite us! If you are
+  unhappy, please cite us anyway (and feel free to complain
+  as well).
+type: software
 authors:
-- family-names: "Robach"
-  given-names: "Kayané"
-  orcid: "https://orcid.org/0000-0002-5725-623X"
-- family-names: "Hof"
-  given-names: "Michel H"
-title: "FlexRL"
+  - given-names: Kayané
+    family-names: robach
+    email: k.c.robach@amsterdamumc.nl
+    affiliation: Amsterdam UMC
+    orcid: 'https://orcid.org/0000-0002-5725-623X'
+  - given-names: Michel Hendrik Pieter
+    family-names: Hof
+    affiliation: Amsterdam UMC
+identifiers:
+  - type: doi
+    value: 10.68365/jrepstat.2026.11
+repository-code: 'https://github.com/robachowyk/FlexRL'
+abstract: >-
+  FlexRL, a package for flexible probabilistic record
+  linkage with linked data quality diagnostics in view of
+  downstream inference.
+keywords:
+  - record linkage
+license: CC-BY-4.0
 version: 2.0.0
-doi: 10.68365/jrepstat.2026.11
-date-released: 2026-11-09
-url: "https://github.com/robachowyk/FlexRL"
+date-released: '2026-11-09'
