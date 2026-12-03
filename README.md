@@ -187,7 +187,7 @@ For other requests, contact _robachowyk@gmail.com_.
 
 ## 📝 How to cite
 
-If you use FlexRL, please cite the software article and the methodological paper:
+If you use FlexRL, please cite the methodological paper and the software article:
 
 ```bibtex
 @article{RLrobachetal25,
@@ -199,4 +199,14 @@ If you use FlexRL, please cite the software article and the methodological paper
 }
 
 ```
-<!-- TODO: add the software article once on arXiv, and a CITATION file so GitHub shows "Cite this repository" -->
+
+```bibtex
+@article{RLrobachetal26,
+  author  = {Robach, Kayan\'e and van de Wiel, Mark A. and Hof, Michel H.},
+  title   = {FlexRL: an R package for Flexible Record Linkage and Linked Data Quality Assessment},
+  journal = {Journal of Reproducible Statistics},
+  year    = {2026},
+  doi     = {10.68365/jrepstat.2026.11}
+}
+
+```
