@@ -1,4 +1,4 @@
-# FlexRL ![FlexRL hex sticker](pkgdown/favicon/favicon.svg)
+# FlexRL ![FlexRL hex sticker](/pkgdown/favicon/favicon.svg)
 
 ## Overview
 
