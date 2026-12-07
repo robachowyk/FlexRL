@@ -1,4 +1,4 @@
-# FlexRL <img src="pkgdown/favicon/favicon.svg" align="right" height="139" alt="FlexRL hex sticker" />
+# FlexRL <img src="/pkgdown/favicon/favicon.svg" align="right" height="139" alt="FlexRL hex sticker" />
 
 <!-- badges: start -->
 [![](https://cranlogs.r-pkg.org/badges/grand-total/FlexRL)](https://CRAN.R-project.org/package=FlexRL)
